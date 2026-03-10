@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env
+
+# Data files
+data/*.csv
+data/*.json
+
+# Ollama models
+*.gguf
+
+# OS
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log

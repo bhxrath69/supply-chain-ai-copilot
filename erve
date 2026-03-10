@@ -1,0 +1,21 @@
+[0;1;32m●[0m ollama.service - Ollama Service
+     Loaded: loaded (]8;;file://bharathlaptop/etc/systemd/system/ollama.service/etc/systemd/system/ollama.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Tue 2026-03-10 10:05:32 IST; 7min ago
+   Main PID: 2226 (ollama)
+      Tasks: 30 (limit: 16389)
+     Memory: 5.6G (peak: 5.6G)
+        CPU: 6min 56.735s
+     CGroup: /system.slice/ollama.service
+             ├─[0;38;5;245m2226 /usr/local/bin/ollama serve[0m
+             └─[0;38;5;245m5132 /usr/local/bin/ollama runner --model /usr/share/ollama/.ollama/models/blobs/sha256-633fc5be925f9a484b61d6f9b9a78021eeb462100bd557309f01ba84cac26adf --port 32977[0m
+
+Mar 10 10:08:21 bharathlaptop ollama[2226]: llama_context: graph nodes  = 935
+Mar 10 10:08:21 bharathlaptop ollama[2226]: llama_context: graph splits = 1
+Mar 10 10:08:21 bharathlaptop ollama[2226]: time=2026-03-10T10:08:21.436+05:30 level=INFO source=server.go:1388 msg="llama runner started in 4.32 seconds"
+Mar 10 10:08:21 bharathlaptop ollama[2226]: time=2026-03-10T10:08:21.437+05:30 level=INFO source=sched.go:565 msg="loaded runners" count=1
+Mar 10 10:08:21 bharathlaptop ollama[2226]: time=2026-03-10T10:08:21.437+05:30 level=INFO source=server.go:1350 msg="waiting for llama runner to start responding"
+Mar 10 10:08:21 bharathlaptop ollama[2226]: time=2026-03-10T10:08:21.437+05:30 level=INFO source=server.go:1388 msg="llama runner started in 4.32 seconds"
+Mar 10 10:08:43 bharathlaptop ollama[2226]: [GIN] 2026/03/10 - 10:08:43 | 200 | 26.195861098s |       127.0.0.1 | POST     "/api/generate"
+Mar 10 10:08:49 bharathlaptop ollama[2226]: [GIN] 2026/03/10 - 10:08:49 | 200 |  6.398730462s |       127.0.0.1 | POST     "/api/generate"
+Mar 10 10:12:11 bharathlaptop ollama[2226]: [GIN] 2026/03/10 - 10:12:11 | 200 | 12.862876651s |       127.0.0.1 | POST     "/api/generate"
+Mar 10 10:12:22 bharathlaptop ollama[2226]: [GIN] 2026/03/10 - 10:12:22 | 200 | 10.818964152s |       127.0.0.1 | POST     "/api/generate"
